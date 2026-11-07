@@ -1,0 +1,27 @@
+Repository: eawebsol/educentriks-applied-data-science-ai-ml-instructor
+Branch: main
+
+.
+├── 00_Course_Management/
+│   └── README.md
+├── 01_Trainer_Guides/
+│   └── README.md
+├── 02_Completed_Notebooks/
+│   └── README.md
+├── 03_Exercise_Solutions/
+│   └── README.md
+├── 04_Assessment_Answer_Keys/
+│   └── README.md
+├── 05_Case_Studies/
+│   └── README.md
+├── 06_Datasets_and_Data_Dictionaries/
+│   └── README.md
+├── 07_Classroom_Delivery/
+│   └── README.md
+├── 08_Capstone_Evaluation/
+│   └── README.md
+├── assets/
+│   └── README.md
+└── README.md
+
+Note: This is the complete tracked repository tree at the time this file was generated. Empty folders are not tracked by Git and therefore do not appear in the tree.
